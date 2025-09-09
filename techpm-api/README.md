@@ -74,7 +74,7 @@ npm run dev
 
 * Node.js + Express
 * MySQL (via `mysql2/promise`)
-* REST API design with modular routes
+* REST API design with routes
 
 ---
 
