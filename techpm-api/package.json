@@ -1,0 +1,33 @@
+{
+  "name": "techpm-api",
+  "version": "1.0.0",
+  "description": "Project Management API",
+  "keywords": [
+    "api"
+  ],
+  "homepage": "https://github.com/Kyle6012/database-wk8#readme",
+  "bugs": {
+    "url": "https://github.com/Kyle6012/database-wk8/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kyle6012/database-wk8.git"
+  },
+  "license": "ISC",
+  "author": "Meshack Bahati Ouma",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.5"
+  }
+}
